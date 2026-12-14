@@ -34,17 +34,6 @@ A to-do app with a frosted-glass design and a new background photo every time yo
 
 The screenshots show the two built-in pictures. In use, the app loads a random photo instead.
 
-## Run it locally
-
-Download or clone this repository, then open `index.html` in your browser.
-
-To serve it from a local web server instead, run this in the project folder and open [http://localhost:8000](http://localhost:8000):
-
-```bash
-python3 -m http.server 8000
-```
-
-You need an internet connection for the icons, fonts, pop-ups and random photos.
 
 ## How to use
 
