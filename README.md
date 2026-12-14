@@ -96,6 +96,6 @@ screenshots/        images used in this README
 
 ## Author
 
-Azim Baji Krishna
+Mohamed Ali Bouzazi
 
 Feedback and suggestions are welcome.
