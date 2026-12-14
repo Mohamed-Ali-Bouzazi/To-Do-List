@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="icon" href="img/ico.webp" type="image/webp">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <script src="https://unpkg.com/sweetalert@2.1.2/dist/sweetalert.min.js"></script>
+</head>
+
+<body>
+    <div class="photo page-photo" id="pagePhoto" data-fallback="img/bg.jpg"></div>
+
+    <main class="window">
+        <aside class="sidebar" id="containerLeft">
+            <div class="profile">
+                <img src="img/profile.png" alt="">
+                <div>
+                    <p class="name" id="name">User Name</p>
+                    <p class="email" id="email">user@example.com</p>
+                </div>
+            </div>
+
+            <input type="search" id="search" placeholder="Search tasks" aria-label="Search tasks">
+
+            <nav>
+                <button type="button" class="nav-item" id="o1"><i class="bx bx-sun"></i><span class="label">My day</span><span class="count"></span></button>
+                <button type="button" class="nav-item" id="o2"><i class="bx bx-grid"></i><span class="label">This week</span><span class="count"></span></button>
+                <button type="button" class="nav-item" id="o3"><i class="bx bx-calendar-event"></i><span class="label">This month</span><span class="count"></span></button>
+                <button type="button" class="nav-item" id="o4"><i class="bx bx-extension"></i><span class="label">All tasks</span><span class="count"></span></button>
+            </nav>
+
+            <button type="button" class="nav-item logout" id="logoutLink"><i class="bx bx-log-out"></i><span class="label">Log out</span></button>
+        </aside>
+
+        <section class="board">
+            <div class="photo" id="panelPhoto" data-fallback="img/container-bg.jpg"></div>
+
+            <header class="board-head">
+                <button type="button" class="icon-button burger" id="burgerIcon" aria-label="Show lists"><i class="bx bx-menu"></i></button>
+                <div class="heading">
+                    <h1 id="header_title">My day</h1>
+                    <p class="summary"><span id="period"></span><span id="remaining"></span></p>
+                </div>
+                <div class="menu-wrap">
+                    <button type="button" class="icon-button" id="menuButton" aria-label="More options" aria-expanded="false"><i class="bx bx-dots-horizontal-rounded"></i></button>
+                    <div class="task-menu" id="taskMenu" hidden>
+                        <button type="button" id="newPhotos"><i class="bx bx-image"></i> New pictures</button>
+                        <button type="button" class="danger" id="deleteAll"><i class="bx bx-trash-alt"></i> Delete all tasks</button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="task-list" id="TaskContainer"></div>
+
+            <form class="add-bar" id="addForm" novalidate>
+                <input type="text" id="todo" placeholder="Add a task" aria-label="Task" autocomplete="off">
+                <input type="date" id="duedate" aria-label="Due date">
+                <button type="submit" id="addButton"><i class="bx bx-plus"></i> Add</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/backgrounds.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
